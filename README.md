@@ -1,4 +1,4 @@
-# 📚 Projeto IFSC - Gerenciador de Tarefas Acadêmicas
+# 📚 Gerenciador de Tarefas Acadêmicas
 
 Sistema web para organização de tarefas, prazos e atividades acadêmicas com autenticação segura via MySQL. Criado para ajudar **estudantes universitários e professores** a organizar suas atividades de forma simples e acessível.
 
@@ -53,9 +53,9 @@ npm install
 
 ### 2. **Configurar Banco de Dados**
 - Certifique-se de que MySQL está rodando
-- Importe o arquivo `projeto_ifsc.sql`:
+- Importe o arquivo `gerenciador_de_tarefas.sql`:
 ```bash
-mysql -u root -p < projeto_ifsc.sql
+mysql -u root -p < gerenciador_de_tarefas.sql
 ```
 
 ### 3. **Configurar Variáveis de Ambiente**
@@ -67,7 +67,7 @@ DB_HOST=localhost
 DB_PORT=3306
 DB_USER=root
 DB_PASS=sua_senha_mysql
-DB_NAME=projeto_ifsc
+DB_NAME=gerenciador_de_tarefas
 ```
 
 ### 4. **Iniciar o Servidor**
@@ -106,9 +106,9 @@ O servidor estará disponível em: **http://localhost:3000**
 ## 🏗️ Estrutura do Projeto
 
 ```
-projeto-ifsc/
+gerenciador_de_tarefas/
 ├── Server.js                  # Servidor Express + API REST
-├── projeto_ifsc.sql           # Schema do banco de dados
+├── gerenciador_de_tarefas.sql           # Schema do banco de dados
 ├── .env                       # Variáveis de ambiente
 ├── .env.example               # Exemplo de variáveis
 ├── Package.json               # Dependências do projeto
@@ -182,7 +182,7 @@ npm install
 **Erro: "Conexão com banco recusada"**
 - Verifique se MySQL está rodando
 - Confirme credenciais no `.env`
-- Verifique se o banco `projeto_ifsc` foi importado
+- Verifique se o banco `gerenciador_de_tarefas` foi importado
 
 **Erro: "Session secret not configured"**
 - Adicione `SESSION_SECRET` ao `.env`
