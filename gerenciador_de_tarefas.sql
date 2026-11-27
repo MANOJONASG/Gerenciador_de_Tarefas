@@ -1,12 +1,12 @@
--- Script SQL para criar o banco Projeto IFSC
+-- Script SQL para criar o banco Gerenciador de Tarefas
 -- Compatível com MySQL 8+
 -- Não interfere no cadastro nem na porta 3000; ele só prepara o banco.
 
-CREATE DATABASE IF NOT EXISTS projeto_ifsc
+CREATE DATABASE IF NOT EXISTS gerenciador_de_tarefas
   CHARACTER SET utf8mb4
   COLLATE utf8mb4_unicode_ci;
 
-USE projeto_ifsc;
+USE gerenciador_de_tarefas;
 
 -- Para reiniciar do zero, descomente as linhas abaixo:
 -- DROP TABLE IF EXISTS sessions;
